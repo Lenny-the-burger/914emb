@@ -135,6 +135,9 @@
     <None Include=".gitignore" />
     <None Include="readme.md" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="word_vector.cpp" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

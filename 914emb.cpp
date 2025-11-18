@@ -5,6 +5,12 @@
 #include <string>
 #include <unordered_map>
 #include <cstring>
+#include <cmath>
+#include <algorithm>
+
+#include <mlpack/base.hpp>
+
+#include "word_vector.hpp"
 
 using namespace std;
 
@@ -80,7 +86,7 @@ int main() {
 
 	cout << "Loaded " << num_words << " vectors (" << VEC_SIZE << " dimensions each)" << endl << endl;
 
-	// Test: Look up words from our test data
+	// Look up words
 	vector<string> all_words;
 	vector<vector<string>> everything;
 	everything.insert(everything.end(), input.begin(), input.end());
@@ -111,11 +117,7 @@ int main() {
 		}
 	}
 
-	// Cleanup
-	for (int i = 0; i < num_words; ++i) {
-		delete[] embeddings[i];
-	}
-	delete[] embeddings;
+
 
 	return 0;
 }
